@@ -1,0 +1,19 @@
+Отправка: Hello, server!
+Ответ сервера: Hello, server!
+ cd ~/socket/lab03_tcp_echo_timeouts
+python3 client.py
+Отправка: Hello
+Ответ: Hello
+Отправка: Slow message
+Ответ: Slow message
+Отправка: Bye
+Ответ: Bye
+
+Отправка объекта: {'name': 'Alice', 'age': 30, 'grades': [5, 4, 5]}
+Ответ от сервера: {'status': 'ok', 'received': {'name': 'Alice', 'age': 30, 'grades': [5, 4, 5]}}Отправка объекта: {'name': 'Alice', 'age': 30, 'grades': [5, 4, 5]}
+Ответ от сервера: {'status': 'ok', 'received': {'name': 'Alice', 'age': 30, 'grades': [5, 4, 5]}}
+
+Отправка: UDP message!
+Ответ: UDP message!
+Запрос: {'operation': 'balance', 'account': '12345', 'pin': '1111'}
+Ответ сервера: {'status': 'ok', 'balance': 1000.0}
